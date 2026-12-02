@@ -3,3 +3,4 @@ obj/
 publish/
 .vs/
 *.user
+publish.plugin.example.src.zip
