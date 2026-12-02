@@ -1,7 +1,0 @@
-F:\OpenBench\publish\OpenBench.exe
-F:\OpenBench\publish\OpenBench.dll
-F:\OpenBench\publish\OpenBench.deps.json
-F:\OpenBench\publish\OpenBench.runtimeconfig.json
-F:\OpenBench\publish\OpenBench.pdb
-F:\OpenBench\publish\OpenBench.PluginApi.dll
-F:\OpenBench\publish\OpenBench.PluginApi.pdb
