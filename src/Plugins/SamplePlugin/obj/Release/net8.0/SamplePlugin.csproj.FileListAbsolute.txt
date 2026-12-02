@@ -1,0 +1,14 @@
+F:\OpenBench\publish\plugins\SamplePlugin\SamplePlugin.deps.json
+F:\OpenBench\publish\plugins\SamplePlugin\SamplePlugin.runtimeconfig.json
+F:\OpenBench\publish\plugins\SamplePlugin\SamplePlugin.dll
+F:\OpenBench\publish\plugins\SamplePlugin\SamplePlugin.pdb
+F:\OpenBench\src\Plugins\SamplePlugin\obj\Release\net8.0\SamplePlugin.csproj.AssemblyReference.cache
+F:\OpenBench\src\Plugins\SamplePlugin\obj\Release\net8.0\SamplePlugin.GeneratedMSBuildEditorConfig.editorconfig
+F:\OpenBench\src\Plugins\SamplePlugin\obj\Release\net8.0\SamplePlugin.AssemblyInfoInputs.cache
+F:\OpenBench\src\Plugins\SamplePlugin\obj\Release\net8.0\SamplePlugin.AssemblyInfo.cs
+F:\OpenBench\src\Plugins\SamplePlugin\obj\Release\net8.0\SamplePlugin.csproj.CoreCompileInputs.cache
+F:\OpenBench\src\Plugins\SamplePlugin\obj\Release\net8.0\SamplePlugin.dll
+F:\OpenBench\src\Plugins\SamplePlugin\obj\Release\net8.0\refint\SamplePlugin.dll
+F:\OpenBench\src\Plugins\SamplePlugin\obj\Release\net8.0\SamplePlugin.pdb
+F:\OpenBench\src\Plugins\SamplePlugin\obj\Release\net8.0\SamplePlugin.genruntimeconfig.cache
+F:\OpenBench\src\Plugins\SamplePlugin\obj\Release\net8.0\ref\SamplePlugin.dll
