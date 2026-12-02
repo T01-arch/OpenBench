@@ -1,0 +1,14 @@
+F:\OpenBench\src\OpenBench.PluginApi\bin\Release\net8.0\OpenBench.PluginApi.deps.json
+F:\OpenBench\src\OpenBench.PluginApi\bin\Release\net8.0\OpenBench.PluginApi.dll
+F:\OpenBench\src\OpenBench.PluginApi\bin\Release\net8.0\OpenBench.PluginApi.pdb
+F:\OpenBench\src\OpenBench.PluginApi\obj\Release\net8.0\OpenBench.PluginApi.GeneratedMSBuildEditorConfig.editorconfig
+F:\OpenBench\src\OpenBench.PluginApi\obj\Release\net8.0\OpenBench.PluginApi.AssemblyInfoInputs.cache
+F:\OpenBench\src\OpenBench.PluginApi\obj\Release\net8.0\OpenBench.PluginApi.AssemblyInfo.cs
+F:\OpenBench\src\OpenBench.PluginApi\obj\Release\net8.0\OpenBench.PluginApi.csproj.CoreCompileInputs.cache
+F:\OpenBench\src\OpenBench.PluginApi\obj\Release\net8.0\OpenBench.PluginApi.dll
+F:\OpenBench\src\OpenBench.PluginApi\obj\Release\net8.0\refint\OpenBench.PluginApi.dll
+F:\OpenBench\src\OpenBench.PluginApi\obj\Release\net8.0\OpenBench.PluginApi.pdb
+F:\OpenBench\src\OpenBench.PluginApi\obj\Release\net8.0\ref\OpenBench.PluginApi.dll
+F:\OpenBench\publish\plugins\SamplePlugin\OpenBench.PluginApi.deps.json
+F:\OpenBench\publish\plugins\SamplePlugin\OpenBench.PluginApi.dll
+F:\OpenBench\publish\plugins\SamplePlugin\OpenBench.PluginApi.pdb
