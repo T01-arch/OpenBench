@@ -1,7 +1,10 @@
 # OpenBench
 
 A bare-bones C# workbench for Windows. 
-It has an Eclipse inspired layout
+It has an Eclipse inspired layout.
+
+You must install the .net SDK yourself. And point
+it to the main folder, for example "C:\Program Files\dotnet\sdk"
 
 ```
 +------------------+-------------------------------+-----------+
